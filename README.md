@@ -71,10 +71,9 @@ The research project is currently transitioning from the proposal development ph
 - [x] Research proposal development and completion.
 - [x] GitHub repository creation and initial organization.
 - [x] Uploading the completed research proposal.
-- [ ] Finalization of group responsibilities and task allocation.
-- [ ] Development of research instruments (questionnaire, interview guide, and observation checklist).
-- [ ] Pilot study and instrument revisions.
-- [ ] Obtaining research permission and conducting data collection.
+- [x] Finalization of group responsibilities and task allocation.
+- [x] Development of research instruments (questionnaire, interview guide, and observation checklist).
+- [x] Obtaining research permission and conducting data collection.
 - [ ] Data cleaning and preparation.
 - [ ] Quantitative and qualitative data analysis.
 - [ ] Interpretation and discussion of findings.
