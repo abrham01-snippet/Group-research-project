@@ -16,7 +16,7 @@ We are undergraduate students at the School of Information Science, Addis Ababa 
 
 **In this questionnaire, "e-waste" means any ICT equipment that is broken, obsolete or no longer wanted.** This includes computers, monitors, printers, UPS units, batteries, servers, network devices, cables, circuit boards and toner cartridges.
 
-Questions? Contact: `[(https://t.me/+U45yie_dFNZjNTM0)]`
+Questions? Contact: `[https://t.me/+U45yie_dFNZjNTM0]`
 
 - [ ] I have read the information above and agree to take part voluntarily.
 
