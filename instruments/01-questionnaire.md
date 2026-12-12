@@ -1,7 +1,7 @@
 # Questionnaire: E-Waste Awareness and Management Practices among ICT Personnel
 
 **Addis Ababa University · School of Information Science · Research and Technical Writing (INSY-M3061)**
-*Instrument 1 of 3 · Version 0.1 (draft for validation and pilot) · Estimated time: about 8 minutes*
+*Instrument 1 of 3 · Estimated time: about 10 minutes*
 
 ---
 
@@ -16,7 +16,7 @@ We are undergraduate students at the School of Information Science, Addis Ababa 
 
 **In this questionnaire, "e-waste" means any ICT equipment that is broken, obsolete or no longer wanted.** This includes computers, monitors, printers, UPS units, batteries, servers, network devices, cables, circuit boards and toner cartridges.
 
-Questions? Contact: `[Team contact: name · phone · email]`
+Questions? Contact: `[(https://t.me/+U45yie_dFNZjNTM0)]`
 
 - [ ] I have read the information above and agree to take part voluntarily.
 
