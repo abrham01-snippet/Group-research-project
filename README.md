@@ -1,81 +1,71 @@
-# E-Waste Management Research – AAU
+# E-Waste Management Research – Addis Ababa University (AAU)
+
+**Course:** Research and Technical Writing (`INSY-M3061`) – Section 1  
+**Institution:** School of Information Science, Addis Ababa University  
+**Instructor:** Dr. Ermias Abebe
+
+---
 
 ## 1. Project Overview
 
-**Title:** Evaluating E-Waste Management Practices and Awareness Among ICT Personnel in Addis Ababa University.
+**Title:** Evaluating E-Waste Management Practices and Awareness Among ICT Personnel in Addis Ababa University
 
-This study evaluates e-waste awareness, current management practices, and institutional challenges among ICT personnel at Addis Ababa University (AAU). It uses a descriptive cross-sectional mixed-methods approach to develop recommendations for sustainable Green ICT practices.
+This research project evaluates electronic waste (e-waste) awareness, current handling and disposal practices, and institutional barriers among Information and Communication Technology (ICT) personnel at Addis Ababa University (AAU). Using a descriptive cross-sectional mixed-methods design, the study combines voluntary survey responses from AAU ICT staff with semi-structured interviews conducted at the 6 Kilo and 4 Kilo campuses to propose practical Green ICT recommendations for sustainable end-of-life hardware management.
+
+---
 
 ## 2. Repository Structure
 
-| Folder | Description |
-|---|---|
-| `proposal/` | Approved research proposal and design updates |
-| `instruments/` | Questionnaires, interview guides, and observation checklists |
-| `pilot-study/` | Pilot study results and instrument revisions |
-| `data/` | Raw, cleaned, and anonymized datasets |
-| `analysis/` | Statistical analysis files, scripts, and outputs |
-| `report/` | Final research report and declarations |
-| `presentation/` | Final presentation slides |
-| `meeting-notes/` | Meeting records and progress updates |
-| `references/` | Research references and supporting literature |
+| Folder / File | Description |
+| :--- | :--- |
+| `proposal/` | Approved research proposal (`E-waste_Research - proposal .pdf`) |
+| `instruments/` | Final data collection instruments (`01-questionnaire.md`, `02-interview-guide.md`) and usage notes |
+| `pilot-study/` | Pilot testing summary for the interview guide (`README.md`) |
+| `data/surveys/` | Anonymized quantitative survey dataset (`Survey-responses.xlsx`) |
+| `data/Interviews/` | Anonymized interview records from 4 Kilo and 6 Kilo campuses (`.md`) |
+| `analysis/Quantitative/` | Descriptive statistical summary and charts (`survey-analysis.pdf`) |
+| `analysis/Qualitative/` | Qualitative codebook (`codebook.md`) and thematic analysis (`findings.md`) |
+| `report/` | Final research report, Group Contribution Statement, and AI Usage Declaration |
+| `presentation/` | Final presentation slides based on the completed research report |
+| `meeting-notes/` | Team meeting records documenting project planning and progress (`meeting1.md`–`meeting3.md`) |
+| `references/` | Academic literature and regulatory references in APA 7th edition (`references.md`) |
+| `README.md` | Project overview, repository guide, team roles, and reproducibility instructions |
+
+---
 
 ## 3. Software and Datasets
 
-**Software:**
-- IBM SPSS Statistics 26
-- Microsoft Excel
-- Git
-- Github
+**Software & Tools Used:**
+- Microsoft Excel (data cleaning and descriptive statistics)
+- IBM SPSS Statistics 26 (statistical verification and reliability analysis)
+- Git & GitHub (version control and collaborative project tracking)
 
-**Planned Data Sources:**
-- Structured questionnaires
-- Semi-structured interviews
-- Physical observation checklists
-- AAU property records and relevant regulatory documents
+**Datasets & Sources:**
+- **Quantitative Survey Data (`data/surveys/Survey-responses.xlsx`):** 10 voluntary, anonymized responses collected from AAU ICT personnel between December 12 and 13, 2026.
+- **Qualitative Interview Records (`data/Interviews/`):** 3 anonymized semi-structured interviews conducted with ICT staff and a Property Administration Officer at the 6 Kilo and 4 Kilo campuses.
+- **Secondary & Regulatory Sources (`references/references.md`):** Ethiopian e-waste legal frameworks (Regulation No. 425/2018 and Proclamation No. 1090/2018), global e-waste reports, and peer-reviewed higher education Green ICT literature.
+
+*Note: Planned physical observations of campus storage rooms were omitted due to time constraints; all storage and handling findings are based on participant self-reports.*
+
+---
 
 ## 4. Group Members and Responsibilities
-1.Abrham  Kassaye ——— UGR/4875/17
 
-2.Nebiyu  Gelagay ——— UGR/6259/17
+All six members collaborated on the initial research proposal and reviewed the final deliverables. During project execution and repository documentation, tasks were divided as follows:
 
-3.Neima  Jemal    ——— UGR/0407/17
+| No. | Name | Student ID | Key Responsibilities & Repository Contributions |
+| :---: | :--- | :--- | :--- |
+| 1 | **Abrham Kassaye** | `UGR/4875/17` | Coordinated task division across the team; managed `data/surveys/` (survey responses); conducted and uploaded the quantitative analysis in `analysis/Quantitative/`; authored and uploaded the final research report in `report/`; maintained the root `README.md`. |
+| 2 | **Nebiyu Gelagay** | `UGR/6259/17` | Co-led qualitative fieldwork at the 6 Kilo and 4 Kilo campuses and shared the survey questionnaire; uploaded the 4 Kilo and 6 Kilo interview records in `data/Interviews/`; co-authored and uploaded the qualitative analysis and findings in `analysis/Qualitative/`. |
+| 3 | **Neima Jemal** | `UGR/0407/17` | Co-led qualitative fieldwork alongside Nebiyu at the 6 Kilo and 4 Kilo campuses and assisted with survey distribution; uploaded the 4 Kilo and 6 Kilo interview records in `data/Interviews/`; co-authored and uploaded the qualitative analysis and findings in `analysis/Qualitative/`. |
+| 4 | **Gashahun Woldeyohannes** | `UGR/5241/15` | Uploaded the semi-structured interview guide (`02-interview-guide.md`) to `instruments/`; created and uploaded the final presentation slides in `presentation/` based on the completed research report. |
+| 5 | **Betelhem Tadele** | `UGR/0716/15` | Documented and uploaded three meeting-note records (`meeting1.md`, `meeting2.md`, and `meeting3.md`) in `meeting-notes/`. |
+| 6 | **Fitsum Fisseha** | `UGR/2785/17` | Compiled, formatted, and uploaded the project's academic and regulatory sources (`references.md`) in `references/`. |
 
-4.Gashahun  W/Yohannes —— UGR/5241/15
-
-5.Betelhem  Tadele ——— UGR/0716/15
-
-6.Fitsum  Fisha  ——— UGR/2785/17
-
-We have already divided and done the proposal, and  are still figuring the remaining responsibilities out for better division!
+---
 
 ## 5. Reproducing the Analysis
 
-1. Clone or download this repository.
-2. Navigate to `data/` and locate the cleaned dataset.
-3. Open the relevant analysis files in IBM SPSS Statistics 26 or Microsoft Excel.
-4. Follow the documented analysis procedures in `analysis/`.
-5. Review the generated results and outputs.
-
-## 6. Project Documentation
-
-This repository documents the research process, including project development, data collection, analysis, revisions, and final deliverables. It is maintained collaboratively by all group members.
-
-
-## 7. Project Status
-
-The research project is currently transitioning from the proposal development phase to research implementation.
-
-### Progress Tracking
-
-- [x] Research proposal development and completion.
-- [x] GitHub repository creation and initial organization.
-- [x] Uploading the completed research proposal.
-- [x] Finalization of group responsibilities and task allocation.
-- [x] Development of research instruments (questionnaire, interview guide, and observation checklist).
-- [x] Obtaining research permission and conducting data collection.
-- [ ] Data cleaning and preparation.
-- [ ] Quantitative and qualitative data analysis.
-- [ ] Interpretation and discussion of findings.
-- [ ] Final research report preparation.
-- [ ] Preparation and delivery of the final presentation.
+1. **Clone or download** this repository:
+   ```bash
+   git clone <repository-url>
