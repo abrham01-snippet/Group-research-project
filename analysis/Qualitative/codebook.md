@@ -4,7 +4,7 @@
 
 This codebook defines the codes used to analyse interview records on how ICT e-waste is handled at Addis Ababa University (AAU).
 
-## 2. Data sourcess
+## 2. Data sources s
 
 | ID | Participant role | Campus | Record |
 |---|---|---|---|
