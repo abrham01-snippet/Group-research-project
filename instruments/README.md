@@ -15,7 +15,7 @@ Data collection instruments for **Evaluating E-Waste Management Practices and Aw
 
 ## How the instruments were actually used
 
-- **Questionnaire.** The proposal planned a census of about 85 ICT staff. In practice, the questionnaire was shared with ICT staff on a voluntary basis, hoping for at least 10 responses. Results are therefore **descriptive only** (counts and percentages) and cannot be generalised to all AAU ICT staff. Number of responses received: ____.
+- **Questionnaire.** The proposal planned a census of about 85 ICT staff. In practice, the questionnaire was shared with ICT staff on a voluntary basis, hoping for at least 10 responses. Results are therefore **descriptive only** (counts and percentages) and cannot be generalised to all AAU ICT staff. Number of responses received: 10.
 - **Interviews.** Any willing ICT officer, staff member or administrator, plus property administration staff where available. Each interview was about 10 minutes. Consent was verbal.
 - **Observation.** Not carried out (not enough time). Statements about storage and handling conditions in our findings come from **what participants reported** in interviews and the questionnaire, not from direct observation.
 - **Pilot.** The instruments went straight to fieldwork without a separate pilot study.
