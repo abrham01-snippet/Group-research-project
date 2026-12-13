@@ -6,7 +6,7 @@
 
 **A:** According to the respondents, when an ICT device becomes faulty, the initial procedure involves evaluating whether it can be repaired. A technician inspects the equipment to assess if it can be restored and reused. If the equipment is deemed unserviceable, it is transferred to the Property Administration Department ("ንብረት ክፍል").
 
-At the Property Administration Department, the decommissioned electronic equipment is collected and stored. Technicians subsequently examine the equipment to determine if specific components can be salvaged and repurposed as spare parts for repairing other devices. The remaining equipment is accumulated and ultimately transferred to an external vendor, Hefl, identified by respondents as the company responsible for electronic waste management.
+At the Property Administration Department, the decommissioned electronic equipment is collected and stored. Technicians subsequently examine the equipment to determine if specific components can be salvaged and repurposed as spare parts for repairing other devices. The remaining equipment is accumulated and ultimately transferred to an external vendor, Hefli, identified by respondents as the company responsible for electronic waste management.
 
 ### Q2: For how long does the accumulated e-waste remain in the storage area?
 
