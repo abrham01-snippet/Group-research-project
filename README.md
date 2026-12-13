@@ -66,6 +66,38 @@ All six members collaborated on the initial research proposal and reviewed the f
 
 ## 5. Reproducing the Analysis
 
-1. **Clone or download** this repository:
-   ```bash
-   git clone <repository-url>
+1. **Clone or download** this repository using: `git clone https://github.com/abrham01-snippet/Group-research-project.git`
+2. **Quantitative Analysis:**
+   - Open `data/surveys/Survey-responses.xlsx` in Microsoft Excel or IBM SPSS Statistics 26.
+   - Review the descriptive statistics (counts, percentages, subscale means, standard deviations, and Cronbach's alpha) documented in `analysis/Quantitative/survey-analysis.pdf`.
+3. **Qualitative Analysis:**
+   - Read the anonymized campus interview records in `data/Interviews/`.
+   - Cross-check the coding definitions in `analysis/Qualitative/codebook.md` against the thematic synthesis in `analysis/Qualitative/findings.md`.
+4. **Final Synthesis:**
+   - Review the complete integrated report, Group Contribution Statement, and AI Usage Declaration in `report/`.
+
+---
+
+## 6. Ethics and Data Privacy
+
+Participation in both the survey and interviews was strictly voluntary and based on informed consent. No personal names, phone numbers, or raw audio recordings are stored in this repository. Interview participants are referenced solely by anonymized role-campus codes (`ICT6`, `PAO`, and `ICT4`), and all survey records are anonymized.
+
+---
+
+## 7. Project Status
+
+The research execution, data analysis, and final report preparation phases are complete.
+
+### Progress Tracking
+
+- [x] Research proposal development and approval
+- [x] GitHub repository creation and folder organization
+- [x] Finalization of group responsibilities and task allocation
+- [x] Development and pilot testing of research instruments
+- [x] Data collection (voluntary ICT survey and 6 Kilo / 4 Kilo interviews)
+- [x] Data cleaning, anonymization, and dataset upload
+- [x] Quantitative and qualitative data analysis
+- [x] Interpretation and discussion of findings
+- [x] Final research report, Group Contribution Statement, and AI Usage Declaration
+- [x] Final presentation slide preparation
+- [ ] Final presentation delivery
