@@ -2,8 +2,7 @@
 # Meeting 2: Literature and Findings Review
 
 **Project:** Green ICT Practices in Higher Education  
-**Date:** December 5, 2026  
-**Meeting Type:** Hypothetical Group Meeting  
+**Date:** December 2, 2026   
 **Participants:** All six group members
 
 ## 1. Meeting Objective
