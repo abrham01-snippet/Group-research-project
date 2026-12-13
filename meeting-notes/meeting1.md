@@ -1,10 +1,9 @@
 
 # Meeting 1: Project Planning and Topic Understanding
 
-> Note: This is a hypothetical meeting record prepared for an academic group project. The meeting details are illustrative.
 
 - **Project topic:** Green IT Practices among Higher Education Institutions – A Case Study from Ethiopia
-- **Date:** 2 December 2026
+- **Date:** 15 november 2026
 - **Time:** 2:00 PM – 3:00 PM
 - **Location:** University library study area
 - **Participants:** Six group members
