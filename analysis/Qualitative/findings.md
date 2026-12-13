@@ -105,4 +105,4 @@ These draw on participants' suggestions and the researchers' reading of the find
 
 Abebe, E. (n.d.). *Green IT practices among higher education institutions – A case study from Ethiopia*.
 
-Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. *Qualitative Research in Psychology, 3*(2), 77–101.
+Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. *Qualitative Research in Psychology, 3*(2), 77–101.1
