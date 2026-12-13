@@ -28,4 +28,4 @@
 
 ### Q7: What one or two changes would improve this, and who would need to act?
 
-**A:** Operational latency between reporting e-waste and its physical retrieval must be mitigated. In some cases, legacy e-waste remained uncollected for approximately 30 years prior to removal.
+**A:** Operational latency between reporting e-waste and its physical retrieval must be mitigated. In some cases, legacy e-waste remained uncollected for approximately 30 years prior to removal.ii
