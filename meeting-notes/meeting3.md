@@ -2,8 +2,7 @@
 # Meeting 3: Recommendations and Final Review
 
 **Project:** Green ICT Practices in Higher Education  
-**Date:** December 9, 2026  
-**Meeting Type:** Hypothetical Group Meeting  
+**Date:** December 9, 2026   
 **Participants:** All six group members
 
 ## 1. Meeting Objective
